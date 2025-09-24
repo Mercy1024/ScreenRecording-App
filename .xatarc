@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://Kayden-s-workspace-1kni71.us-east-1.xata.sh/db/snapcast_database",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
